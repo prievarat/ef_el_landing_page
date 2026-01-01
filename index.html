@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English File Elementary - Applications</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Nunito:wght@400;700&display=swap');
+
+        :root {
+            --primary-500: #F4A329;
+            --primary-700: #B45309;
+            --secondary-500: #2BB6B4;
+            --secondary-700: #0F766E;
+            --accent-500: #E8467B;
+            --bg: #FFF7F2;
+            --surface: #FFFFFF;
+            --text: #1F2937;
+            --text-muted: #6B7280;
+        }
+
+        body {
+            font-family: 'Inter', 'Nunito', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            padding: 2rem 1rem;
+        }
+
+        .heading-font {
+            font-family: 'Nunito', sans-serif;
+        }
+
+        /* Warm, school-like card styling */
+        .app-card {
+            background: var(--surface);
+            border-radius: 16px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .app-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary-500);
+            box-shadow: 0 10px 15px -3px rgba(244, 163, 41, 0.2);
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 40%;
+            height: 4px;
+            background: var(--secondary-500);
+            border-radius: 999px;
+        }
+
+        .global-feature {
+            background: linear-gradient(135deg, #ffffff 0%, #fffbf0 100%);
+            border: 2px solid var(--primary-500);
+        }
+    </style>
+</head>
+<body class="max-w-5xl mx-auto">
+
+    <header class="text-center mb-12">
+        <h1 class="heading-font text-4xl font-bold text-gray-800 mb-2">English File Elementary</h1>
+        <p class="text-lg text-gray-600">Interactive Learning Applications Hub</p>
+    </header>
+
+    <section class="mb-16">
+        <h2 class="heading-font text-2xl font-bold text-gray-700 mb-6 flex items-center gap-2">
+            <i data-lucide="sparkles" class="text-orange-500"></i> Essential Tools
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <a href="https://prievarat.github.io/ef_el_vocab/" target="_blank" class="app-card global-feature p-8 flex items-center gap-6">
+                <div class="bg-orange-100 p-4 rounded-2xl">
+                    <i data-lucide="book-open" class="w-8 h-8 text-orange-600"></i>
+                </div>
+                <div>
+                    <h3 class="heading-font text-xl font-bold text-gray-800">Vocabulary Practice</h3>
+                    <p class="text-sm text-gray-500 mt-1">Master words from every unit.</p>
+                </div>
+            </a>
+            <a href="https://prievarat.github.io/ef_el_grammar/" target="_blank" class="app-card global-feature p-8 flex items-center gap-6">
+                <div class="bg-teal-100 p-4 rounded-2xl">
+                    <i data-lucide="cpu" class="w-8 h-8 text-teal-600"></i>
+                </div>
+                <div>
+                    <h3 class="heading-font text-xl font-bold text-gray-800">Grammar & Tests</h3>
+                    <p class="text-sm text-gray-500 mt-1">Grammar explanations and practice tests.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="section-title heading-font text-2xl font-bold text-gray-800">File 5: Daily Life</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4">
+            <a href="https://prievarat.github.io/el_5a_multilingual_helper/" target="_blank" class="app-card p-6">
+                <i data-lucide="languages" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Multilingual Helper</h3>
+                <p class="text-xs text-muted">Translation and communication tools.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_5a_skilltree/" target="_blank" class="app-card p-6">
+                <i data-lucide="git-branch" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Skill Tree Journey</h3>
+                <p class="text-xs text-muted">Visualize your progress.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_5c_weather_london/" target="_blank" class="app-card p-6">
+                <i data-lucide="cloud-sun" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">London Weather</h3>
+                <p class="text-xs text-muted">Practice describing the weather.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="section-title heading-font text-2xl font-bold text-gray-800">File 6: People</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4">
+            <a href="https://prievarat.github.io/el_6a_hassan/" target="_blank" class="app-card p-6">
+                <i data-lucide="user" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Hassan's Story</h3>
+                <p class="text-xs text-muted">Interactive reading & listening helper.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_6b_like_hate/" target="_blank" class="app-card p-6">
+                <i data-lucide="heart" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Like & Hate</h3>
+                <p class="text-xs text-muted">Expressing preferences correctly.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="section-title heading-font text-2xl font-bold text-gray-800">File 7: Past & Present</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4">
+            <a href="https://prievarat.github.io/el_7a_painters/" target="_blank" class="app-card p-6">
+                <i data-lucide="palette" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Famous Painters</h3>
+                <p class="text-xs text-muted">Art-based vocabulary and history.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_7a_selfie/" target="_blank" class="app-card p-6">
+                <i data-lucide="camera" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Selfie Project</h3>
+                <p class="text-xs text-muted">Describing photos and people.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_7b_pasttense/" target="_blank" class="app-card p-6">
+                <i data-lucide="rewind" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Past Tense Trainer</h3>
+                <p class="text-xs text-muted">Drill irregular and regular verbs.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_7b_madlibs/" target="_blank" class="app-card p-6">
+                <i data-lucide="keyboard" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">Grammar Mad Libs</h3>
+                <p class="text-xs text-muted">Fun creative writing practice.</p>
+            </a>
+            <a href="https://prievarat.github.io/el_7c_new_years/" target="_blank" class="app-card p-6">
+                <i data-lucide="calendar" class="text-secondary-500 mb-4"></i>
+                <h3 class="font-bold mb-1">New Year's Resolutions</h3>
+                <p class="text-xs text-muted">Future plans and goals.</p>
+            </a>
+        </div>
+    </section>
+
+    <footer class="text-center mt-20 text-gray-400 text-sm">
+        <p>&copy; English File Elementary Portal • Created for Students</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
